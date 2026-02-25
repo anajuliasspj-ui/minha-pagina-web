@@ -1,14 +1,15 @@
 body{
     background-color:  #a8f5ffab;
-    color: #e0da88;
+    color: #fff56e;
     font-family: 'Segoe UI', sans-serif;
     text-align:center;
 
 }
 img{
     border-radius: 20px;
-    border: 5px solid #e0da88;
-    box-shadow: 0px 0px 20px #e0da88;
+    border: 5px solid #fff56e;
+    border: 5px solid #fff56e;
+    box-shadow: 0px 0px 20px #fff56e;
     width: 400px;
     height: auto;
 }
@@ -19,3 +20,81 @@ img:hover{
     cursor: pointer;
     transition: 0.5s;
 }
+
+       
+/* Fonte para o título principal */
+h1.titulo-elegante {
+    font-family: 'Parisienne', cursive;
+    font-size: 50px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* Fonte para os parágrafos */
+p.texto-rascunho, p {
+    font-family: 'Shadows Into Light', cursive;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+/* imagens não ficarem gigantes */
+img {
+    max-width: 200px;
+    display: inline-block;
+    margin: 10px;
+    border-radius: 10px;
+}   
+
+.foto-post{
+  filter: sepia(0.8);
+  filter: blur(5px);
+  filter: hue-rotate(90deg);
+  filter: drop-shadow(10px 10px 30px  blue);
+
+}
+
+
+
+/* Container que cobre todo o fundo */
+.nuvens-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Fica atrás de todo o conteúdo */
+  background: linear-gradient(#87CEEB, #E0F6FF); /* Um azul céu suave */
+  overflow: hidden;
+}
+
+/* Estilo geral das nuvens */
+.nuvem {
+  position: absolute;
+  font-size: 80px; /* Tamanho da nuvem */
+  opacity: 0.7;
+  animation: flutuar linear infinite;
+}
+
+/* Posições individuais e velocidades diferentes */
+.n1 { top: 10%; animation-duration: 20s; }
+.n2 { top: 40%; animation-duration: 35s; font-size: 120px; opacity: 0.5; }
+.n3 { top: 70%; animation-duration: 25s; }
+
+/* Animação para mover da esquerda para a direita */
+@keyframes flutuar {
+  from { left: -150px; }
+  to { left: 100%; }
+}
+
+
+
+.snoopy-fixo {
+  position: fixed;
+  bottom: 0;
+  right: 20px;
+  width: 150px;
+  z-index: 100;
+  filter: drop-shadow(5px 5px 0px rgba(0,0,0,0.1));
+}
+
+ 
